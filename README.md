@@ -1,3 +1,10 @@
+# Meu Portfólio — Luis (antigo — Vite + React + TypeScript)
+
+Portfólio pessoal de Luis Henrique Vieira de Oliveira com seções Hero, Sobre, Projetos, Habilidades e Contato (formulário com EmailJS e partículas). Versão antiga — o portfólio atual é o [Cyberfolio](https://cyberfolio-five.vercel.app/).
+
+---
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
